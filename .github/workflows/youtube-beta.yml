@@ -1,0 +1,26 @@
+# Publishes upstream's newest YouTube prerelease (anxdpanic/plugin.video.youtube) to the
+# youtube-beta branch, which repository.dontpanic2 reads as a third <dir>. The work is in
+# .github/youtube-beta.sh. Actions are GitHub's own, pinned by commit.
+name: youtube-beta
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-beta
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: .github/youtube-beta.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
