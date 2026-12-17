@@ -1074,60 +1074,60 @@ msgctxt "#31641"
 msgid "Passthrough"
 msgstr ""
 
-msgctxt "#31900"
+msgctxt "#31312"
 msgid "Show backdrop on pause"
 msgstr ""
 
-msgctxt "#31901"
+msgctxt "#31313"
 msgid "Show Restart Kodi option in exit menu"
 msgstr ""
 
 
 #: /xml/Font.xml
-msgctxt "#31902"
+msgctxt "#31302"
 msgid "Open Sans (needs McFontFace)"
 msgstr ""
 
 #: /xml/Font.xml
-msgctxt "#31903"
+msgctxt "#31303"
 msgid "Hind (needs McFontFace)"
 msgstr ""
 
 #: /xml/Font.xml
-msgctxt "#31904"
+msgctxt "#31304"
 msgid "PT Sans (needs McFontFace)"
 msgstr ""
 
 #: /xml/Font.xml
-msgctxt "#31905"
+msgctxt "#31305"
 msgid "Inter (needs McFontFace)"
 msgstr ""
 
 #: /xml/Font.xml
-msgctxt "#31906"
+msgctxt "#31306"
 msgid "Lato (needs McFontFace)"
 msgstr ""
 
 #: /xml/Font.xml
-msgctxt "#31907"
+msgctxt "#31307"
 msgid "DejaVu Sans (needs McFontFace)"
 msgstr ""
 
 #: /xml/Font.xml
-msgctxt "#31908"
+msgctxt "#31308"
 msgid "Source Sans 3 (needs McFontFace)"
 msgstr ""
 
 #: /xml/Font.xml
-msgctxt "#31909"
+msgctxt "#31309"
 msgid "Noto Sans (old default, bundled)"
 msgstr ""
 
 #: /xml/Font.xml
-msgctxt "#31910"
+msgctxt "#31310"
 msgid "Inter UI (default, bundled)"
 msgstr ""
 
-msgctxt "#31911"
+msgctxt "#31311"
 msgid "Exit Menu customization"
 msgstr ""
